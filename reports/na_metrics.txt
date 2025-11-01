@@ -1,0 +1,13 @@
+Task: na
+PR-AUC: 0.7125
+ROC-AUC: 0.78125
+Best thr: 0.250
+
+              precision    recall  f1-score   support
+
+           0      0.786     0.917     0.846        12
+           1      0.833     0.625     0.714         8
+
+    accuracy                          0.800        20
+   macro avg      0.810     0.771     0.780        20
+weighted avg      0.805     0.800     0.793        20

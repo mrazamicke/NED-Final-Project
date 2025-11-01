@@ -1,0 +1,12 @@
+Average Precision (PR-AUC): 0.420
+ROC-AUC: 0.680
+Best threshold (F1): 0.205
+
+              precision    recall  f1-score   support
+
+           0      0.867     0.867     0.867        15
+           1      0.600     0.600     0.600         5
+
+    accuracy                          0.800        20
+   macro avg      0.733     0.733     0.733        20
+weighted avg      0.800     0.800     0.800        20

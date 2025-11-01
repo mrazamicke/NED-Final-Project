@@ -1,0 +1,17 @@
+feature,importance
+hh_coverage_pct_lag1,0.12832980657828438
+still_na_lag1,0.11632832748992805
+still_missed_lag1,0.10960250485584297
+icm_ops_failures_lag1,0.09879722032097317
+icm_recall_pct_lag1,0.09202782754340515
+still_refusal_lag1,0.08111854566470812
+afghan_coverage_lag1,0.07970291375790166
+same_day_pct_lag1,0.07932836531440776
+afghan_target_lag1,0.062229655686541305
+town_GADAP,0.05463876545339949
+icm_fm_pct_lag1,0.0403642131653358
+admin_coverage_pct_lag1,0.03523856793399107
+town_ORANGI,0.0131390806575676
+town_SITE,0.009154205577713483
+zd_covered_lag1,0.0
+zd_recorded_lag1,0.0

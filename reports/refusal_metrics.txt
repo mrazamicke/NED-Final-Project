@@ -1,0 +1,13 @@
+Task: refusal
+PR-AUC: 0.5722222222222222
+ROC-AUC: 0.6111111111111112
+Best thr: 0.471
+
+              precision    recall  f1-score   support
+
+           0      0.611     1.000     0.759        11
+           1      1.000     0.222     0.364         9
+
+    accuracy                          0.650        20
+   macro avg      0.806     0.611     0.561        20
+weighted avg      0.786     0.650     0.581        20

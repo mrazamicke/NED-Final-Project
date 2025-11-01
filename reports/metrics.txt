@@ -1,0 +1,13 @@
+Underperform threshold (%): 90.0
+Average Precision (PR-AUC): 0.6448645104895104
+ROC-AUC: 0.71875
+Best threshold: 0.157
+
+              precision    recall  f1-score   support
+
+           0      0.857     0.500     0.632        12
+           1      0.538     0.875     0.667         8
+
+    accuracy                          0.650        20
+   macro avg      0.698     0.688     0.649        20
+weighted avg      0.730     0.650     0.646        20
